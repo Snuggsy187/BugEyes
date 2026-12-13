@@ -4,7 +4,7 @@ For the Acorn Electron
 
 [by @Snuggsy187](https://bsky.app/profile/snuggsy187.bsky.social)
 
-A redesign and streamlining of the original 1984 game by Icon Software.
+A redesign and streamlining of the 1985 game by Icon Software.
 
 Free download.... donations quite welcome at
 
