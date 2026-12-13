@@ -12,11 +12,11 @@ Free download.... donations quite welcome at
 
 Version 0.9 - 13th December 2026:
 
-[DFS Image](https://github.com/Snuggsy187/Chuckulus/raw/main/Chuckulus-BE-V1-1.ssd)
+[DFS Image](https://github.com/Snuggsy187/BugEyes/raw/main/BugEyes-0-9.ssd)
 
-[ADFS Image](https://github.com/Snuggsy187/Chuckulus/raw/main/Chuckulus-BE-V1-1.adf)
+[ADFS Image](https://github.com/Snuggsy187//BugEyes/raw/main/BugEyes-0-9.adf)
 
-[Tape Image](https://github.com/Snuggsy187/Chuckulus/raw/main/Chuckulus-Electron-V1-1.uef)
+[Tape Image](https://github.com/Snuggsy187//BugEyes/raw/main/BugEyes-0-9.uef)
 
 [Play online with Electroniq , an Acorn Electron emulator by 0xC0DE](https://0xc0de6502.github.io/electroniq/?dfs&autoboot&disk0=https://raw.githubusercontent.com/Snuggsy187/Chuckulus/main/Chuckulus-BE-V1-1.ssd)
 
