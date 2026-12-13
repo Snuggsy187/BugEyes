@@ -18,14 +18,13 @@ Version 0.9 - 13th December 2026:
 
 [Tape Image](https://github.com/Snuggsy187//BugEyes/raw/main/BugEyes-0-9.uef)
 
-[Play online with Electroniq , an Acorn Electron emulator by 0xC0DE](https://0xc0de6502.github.io/electroniq/?dfs&autoboot&disk0=https://raw.githubusercontent.com/Snuggsy187/Chuckulus/main/Chuckulus-BE-V1-1.ssd)
+[Play online with Electroniq , an Acorn Electron emulator by 0xC0DE](https://0xc0de6502.github.io/electroniq/?dfs&autoboot&disk0=https://raw.githubusercontent.com/Snuggsy187/BugEyes/main/BugEyes-0-9.ssd)
 
-![Electron Chuckulus Title Screen](https://github.com/Snuggsy187/Chuckulus/blob/main/png/C1.png)
-![Electron Chuckulus Instructions Screen](https://github.com/Snuggsy187/Chuckulus/blob/main/png/C2.png)
+![Title Screen](https://github.com/Snuggsy187/Bugeyes/raw/main/Bug1.png)
+![Instructions Screen](https://github.com/Snuggsy187/Bugeyes/raw/main/Bug2.png)
 
-![Electron Chuckulus Menu Screen](https://github.com/Snuggsy187/Chuckulus/blob/main/png/C3.png)
+![Menu Screen](https://github.com/Snuggsy187/Bugeyes/raw/main/Bug3.png)
 
-![Electron Chuckulus Grab 1](https://github.com/Snuggsy187/Chuckulus/blob/main/png/C4.png)
-![Electron Chuckulus Grab 2](https://github.com/Snuggsy187/Chuckulus/blob/main/png/C5.png)
-![Electron Chuckulus Grab 3](https://github.com/Snuggsy187/Chuckulus/blob/main/png/C6.png)
+![Grab 1](https://github.com/Snuggsy187/Bugeyes/raw/main/Bug4.png)
+![Grab 2](https://github.com/Snuggsy187/Bugeyes/raw/main/Bug5.png)
 
