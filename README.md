@@ -10,15 +10,15 @@ Free download.... donations quite welcome at
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/snuggsy187)
 
-Version 0.9 - 13th December 2026:
+Version 1.0 - 17th December 2026:
 
-[DFS Image](https://github.com/Snuggsy187/BugEyes/raw/main/BugEyes-0-9.ssd)
+[DFS Image](https://github.com/Snuggsy187/BugEyes/raw/main/BugEyes-1-0.ssd)
 
-[ADFS Image](https://github.com/Snuggsy187//BugEyes/raw/main/BugEyes-0-9.adf)
+[ADFS Image](https://github.com/Snuggsy187//BugEyes/raw/main/BugEyes-1-0.adf)
 
-[Tape Image](https://github.com/Snuggsy187//BugEyes/raw/main/BugEyes-0-9.uef)
+[Tape Image](https://github.com/Snuggsy187//BugEyes/raw/main/BugEyes-1-0.uef)
 
-[Play online with Electroniq , an Acorn Electron emulator by 0xC0DE](https://0xc0de6502.github.io/electroniq/?dfs&autoboot&disk0=https://raw.githubusercontent.com/Snuggsy187/BugEyes/main/BugEyes-0-9.ssd)
+[Play online with Electroniq , an Acorn Electron emulator by 0xC0DE](https://0xc0de6502.github.io/electroniq/?dfs&autoboot&disk0=https://raw.githubusercontent.com/Snuggsy187/BugEyes/main/BugEyes-1-0.ssd)
 
 ![Title Screen](https://github.com/Snuggsy187/Bugeyes/raw/main/Bug1.png)
 ![Instructions Screen](https://github.com/Snuggsy187/Bugeyes/raw/main/Bug2.png)
